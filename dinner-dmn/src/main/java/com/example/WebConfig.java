@@ -17,6 +17,23 @@ public class WebConfig implements WebMvcConfigurer {
     @Bean
     public InternalResourceViewResolver viewResolver() {
     	System.out.println("Hiiii...................");
+    	System.out.println("Hiiii...................");
+    	System.out.println("Hiiii...................");
+    	System.out.println("Hiiii...................");
+    	System.out.println("Hiiii...................");
+    	System.out.println("Hiiii...................");
+    	System.out.println("Hiiii...................");
+    	System.out.println("Hiiii...................");
+    	System.out.println("Hiiii...................");
+    	System.out.println("Hiiii...................");
+    	System.out.println("Hiiii...................");
+    	System.out.println("Hiiii...................");
+    	System.out.println("Hiiii...................");
+    	System.out.println("Hiiii...................");
+    	System.out.println("Hello......");
+    	System.out.println("Hello......");
+    	System.out.println("Hello......");
+    	System.out.println("Hello......");
 
         InternalResourceViewResolver resolver =
                 new InternalResourceViewResolver();
